@@ -322,8 +322,8 @@
           { "id": 5, "name": "Aleksa Ninić", "role": "Elektroplaner", "imagePlaceholder": "ALEKSA", "image": "/people/002-Aleksa-Ninic.jpg" },
           { "id": 6, "name": "Mateja Stanković", "role": "Elektroplaner", "imagePlaceholder": "MATEJA", "image": "/people/004-Mateja-Stankovic.jpg" },
           { "id": 8, "name": "Denis Rakić", "role": "Elektroplaner", "imagePlaceholder": "DENIS", "image": "/people/008-Denis-Rakic.jpg" },
-          { "id": 15, "name": "Mihajlo Hrćan", "role": "Elektroplaner", "imagePlaceholder": "MIHAJLO", "image": "/people/Mihajlo Hrcan.jpg" },
-          { "id": 16, "name": "Sandra Stanković", "role": "Elektroplaner", "imagePlaceholder": "SANDRA", "image": "/people/Sandra Stankovic.jpg" }
+          { "id": 15, "name": "Mihajlo Hrćan", "role": "Elektroplaner", "imagePlaceholder": "MIHAJLO", "image": "/people/Mihajlo Hrcan.webp" },
+          { "id": 16, "name": "Sandra Stanković", "role": "Elektroplaner", "imagePlaceholder": "SANDRA", "image": "/people/Sandra Stankovic.webp" }
         ]
       },
       "masinska": {
@@ -331,7 +331,7 @@
         "members": [
           { "id": 9, "name": "Vladan Mučibabić", "role": "Projektleiter", "imagePlaceholder": "VLADAN", "image": "/people/default-avatar.png" },
           { "id": 10, "name": "Strahinja Stojiljković", "role": "Maschinenbauplaner", "imagePlaceholder": "STRAHINJA", "image": "/people/009_Strahinja_Stojiljkovic.jpg" },
-          { "id": 17, "name": "Jovan Geratović", "role": "Maschinenbauplaner", "imagePlaceholder": "JOVAN", "image": "/people/Jovan Geratovic.jpg" },
+          { "id": 17, "name": "Jovan Geratović", "role": "Maschinenbauplaner", "imagePlaceholder": "JOVAN", "image": "/people/Jovan Geratovic.webp" },
           { "id": 7, "name": "Nikola Raketić", "role": "Maschinenbauplaner", "imagePlaceholder": "NIKOLA", "image": "/people/006-Nikola-Raketic.jpg" }
         ]
       },

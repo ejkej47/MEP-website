@@ -57,7 +57,7 @@ export default async function ServicesPage({ params }) {
           <div className="relative group">
             <div className="w-full h-full min-h-[300px] bg-neutral-200 border border-neutral-300 relative overflow-hidden">
               <Image 
-                src="/services/MechanicalEngineering.png" 
+                src="/services/MechanicalEngineering.webp" 
                 alt={services.s1.title} 
                 fill
                 className="object-cover"
@@ -91,7 +91,7 @@ export default async function ServicesPage({ params }) {
           <div className="relative group lg:order-1">
             <div className="w-full h-full min-h-[300px] bg-neutral-200 border border-neutral-300 relative overflow-hidden">
               <Image 
-                src="/services/usluge.png" 
+                src="/services/usluge.webp" 
                 alt={services.s2.alt || services.s2.title} 
                 fill
                 className="object-cover"
@@ -125,7 +125,7 @@ export default async function ServicesPage({ params }) {
           <div className="relative group">
             <div className="w-full h-full min-h-[300px] bg-neutral-200 border border-neutral-300 relative overflow-hidden">
               <Image 
-                src="/services/plumbing.png" 
+                src="/services/plumbing.webp" 
                 alt={services.s3.title} 
                 fill
                 className="object-cover"
@@ -159,7 +159,7 @@ export default async function ServicesPage({ params }) {
           <div className="relative group lg:order-1">
             <div className="w-full h-full min-h-[300px] bg-neutral-200 border border-neutral-300 relative overflow-hidden">
               <Image 
-                src="/services/BIMModeling.png" 
+                src="/services/BIMModeling.webp" 
                 alt={services.s4.alt || services.s4.title} 
                 fill
                 className="object-cover"
@@ -193,7 +193,7 @@ export default async function ServicesPage({ params }) {
           <div className="relative group">
             <div className="w-full h-full min-h-[300px] bg-neutral-200 border border-neutral-300 relative overflow-hidden">
               <Image 
-                src="/services/Sustainability.png" 
+                src="/services/Sustainability.webp" 
                 alt={services.s5.title} 
                 fill
                 className="object-cover"
@@ -227,7 +227,7 @@ export default async function ServicesPage({ params }) {
           <div className="relative group lg:order-1">
             <div className="w-full h-full min-h-[300px] bg-neutral-200 border border-neutral-300 relative overflow-hidden">
               <Image 
-                src="/services/Commissioning.png" 
+                src="/services/Commissioning.webp" 
                 alt={services.s6.title} 
                 fill
                 className="object-cover"
@@ -261,7 +261,7 @@ export default async function ServicesPage({ params }) {
           <div className="relative group">
             <div className="w-full h-full min-h-[300px] bg-neutral-200 border border-neutral-300 relative overflow-hidden">
               <Image 
-                src="/services/ProjectManagement.png" 
+                src="/services/ProjectManagement.webp" 
                 alt={services.s7.title} 
                 fill
                 className="object-cover"

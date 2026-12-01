@@ -4,7 +4,7 @@ const rawProjectsData = [
   {
     id: 1,
     year: '2026',
-    image: '/projects/ESMC Dresden 2026.png',
+    image: '/projects/ESMC Dresden 2026.webp',
     title: {
       en: 'ESMC Dresden',
       sr: 'ESMC Drezden',
@@ -24,7 +24,7 @@ const rawProjectsData = [
   {
     id: 2,
     year: '2023–2024',
-    image: '/projects/hypermep-projects-028.png',
+    image: '/projects/hypermep-projects-028.webp',
     title: {
       en: 'Scandic Frankfurt Hafenpark Quartier (HPQ) Hotel',
       sr: 'Hotel Scandic Frankfurt Hafenpark Quartier (HPQ)',
@@ -44,7 +44,7 @@ const rawProjectsData = [
   {
     id: 3,
     year: '2023-2025',
-    image: '/projects/Višenamenska zgrada Degerfeld.png',
+    image: '/projects/Višenamenska zgrada Degerfeld.webp',
     title: {
       en: 'Multipurpose Building Degerfeld',
       sr: 'Višenamenska zgrada Degerfeld',
@@ -64,7 +64,7 @@ const rawProjectsData = [
   {
     id: 4,
     year: '2022-2024',
-    image: '/projects/Tržni centar Dizeldorf.png',
+    image: '/projects/Tržni centar Dizeldorf.webp',
     title: {
       en: 'Shopping Mall Düsseldorf',
       sr: 'Tržni centar Dizeldorf',
@@ -84,7 +84,7 @@ const rawProjectsData = [
   {
     id: 5,
     year: '2024–2025',
-    image: '/projects/hypermep-projects-016.png',
+    image: '/projects/hypermep-projects-016.webp',
     title: {
       en: 'Bergzeit Otterfing Commercial Facility',
       sr: 'Komercijalni objekat Bergzeit Oterfing',
@@ -104,7 +104,7 @@ const rawProjectsData = [
   {
     id: 6,
     year: '2025-2026',
-    image: '/projects/Stambeni objekat ulica Oslobodjenja.png',
+    image: '/projects/Stambeni objekat ulica Oslobodjenja.webp',
     title: {
       en: 'Residential Building Oslobođenja Street',
       sr: 'Stambeni objekat Ulica Oslobođenja',
@@ -124,7 +124,7 @@ const rawProjectsData = [
   {
     id: 7,
     year: '2024-2025',
-    image: '/projects/Porodicna kuca - 2026.png',
+    image: '/projects/Porodicna kuca - 2026.webp',
     title: {
       en: 'Family House 1',
       sr: 'Porodična kuća 1',
@@ -144,7 +144,7 @@ const rawProjectsData = [
   {
     id: 8,
     year: '2024-2025',
-    image: '/projects/Porodicna kuca 3.png',
+    image: '/projects/Porodicna kuca 3.webp',
     title: {
       en: 'Family House 2',
       sr: 'Porodična kuća 2',
@@ -164,7 +164,7 @@ const rawProjectsData = [
   {
     id: 9,
     year: '2024-2025',
-    image: '/projects/Porodicna kuca 4.png',
+    image: '/projects/Porodicna kuca 4.webp',
     title: {
       en: 'Family House 3',
       sr: 'Porodična kuća 3',
@@ -184,7 +184,7 @@ const rawProjectsData = [
   {
     id: 10,
     year: '2023-2025',
-    image: '/projects/Porodicna kuca 2.png',
+    image: '/projects/Porodicna kuca 2.webp',
     title: {
       en: 'Family House 4',
       sr: 'Porodična kuća 4',
@@ -244,7 +244,7 @@ const rawProjectsData = [
   {
     id: 13,
     year: '2025',
-    image: '/projects/image34.jpeg',
+    image: '/projects/image34.webp',
     title: {
       en: 'Self-Service Royal Car Wash, Vršac',
       sr: 'Samouslužna autoperionica Royal, Vršac',

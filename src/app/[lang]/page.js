@@ -76,9 +76,10 @@ export default async function Home({ params }) {
             {/* Velika Slika Placeholder */}
             <div className="w-full aspect-video md:aspect-[21/9] bg-neutral-200 border border-neutral-300 relative flex items-center justify-center overflow-hidden transition-all duration-500">
               <Image 
-                src="/landing/ljudi.png" 
+                src="/landing/ljudi.webp" 
                 alt={landing.statements.s2.title} 
                 fill
+                sizes="(max-width: 768px) 100vw, 1280px"
                 priority
                 className="object-cover"
               />
@@ -104,9 +105,10 @@ export default async function Home({ params }) {
             {/* Velika Slika Placeholder */}
             <div className="w-full aspect-video md:aspect-[21/9] bg-neutral-200 border border-neutral-300 relative flex items-center justify-center overflow-hidden transition-all duration-500">
               <Image 
-                src="/landing/landing-usluge-v2.png" 
+                src="/landing/landing-usluge-v2.webp" 
                 alt={landing.statements.s2.title} 
                 fill
+                sizes="(max-width: 768px) 100vw, 1280px"
                 priority
                 className="object-cover"
               />
@@ -132,9 +134,10 @@ export default async function Home({ params }) {
             {/* Velika Slika Placeholder */}
             <div className="w-full aspect-video md:aspect-[21/9] bg-neutral-200 border border-neutral-300 relative flex items-center justify-center overflow-hidden transition-all duration-500">
               <Image 
-                src="/landing/landing-projekti-v4.png" 
+                src="/landing/landing-projekti-v4.webp" 
                 alt={landing.statements.s3.title} 
                 fill
+                sizes="(max-width: 768px) 100vw, 1280px"
                 className="object-cover"
               />
             </div>
@@ -159,9 +162,10 @@ export default async function Home({ params }) {
             {/* Velika Slika Placeholder */}
             <div className="w-full aspect-video md:aspect-[21/9] bg-neutral-200 border border-neutral-300 relative flex items-center justify-center overflow-hidden transition-all duration-500">
               <Image 
-                src="/landing/featured-ljudi.png" 
+                src="/landing/featured-ljudi.webp" 
                 alt={landing.statements.s4.title} 
                 fill
+                sizes="(max-width: 768px) 100vw, 1280px"
                 className="object-cover"
               />
             </div>
@@ -185,9 +189,10 @@ export default async function Home({ params }) {
             </div>
             <div className="w-full aspect-video md:aspect-[21/9] bg-neutral-200 border border-neutral-300 relative flex items-center justify-center overflow-hidden transition-all duration-500">
               <Image 
-                src="/landing/karijere.png" 
+                src="/landing/karijere.webp" 
                 alt={landing.statements.s5.title} 
                 fill
+                sizes="(max-width: 768px) 100vw, 1280px"
                 className="object-cover"
               />
             </div>
@@ -277,8 +282,8 @@ export default async function Home({ params }) {
             <Image src="/landing/go4energy.png" alt="Go4Energy" width={180} height={80} className="object-contain h-12 w-auto grayscale" />
             <Image src="/landing/hyper_facade.webp" alt="Hyper Facade" width={180} height={80} className="object-contain h-6 w-auto grayscale" />
             <Image src="/landing/tensor.png" alt="Tensor" width={180} height={80} className="object-contain h-16 w-auto grayscale" />
-            <Image src="/landing/divaro.png" alt="Divaro" width={180} height={80} className="object-contain h-16 w-auto grayscale" />
-            <Image src="/landing/elektrobull.png" alt="Elektro bull" width={180} height={80} className="object-contain h-16 w-auto grayscale" />
+            <Image src="/landing/divaro.webp" alt="Divaro" width={180} height={80} className="object-contain h-16 w-auto grayscale" />
+            <Image src="/landing/elektrobull.webp" alt="Elektro bull" width={180} height={80} className="object-contain h-16 w-auto grayscale" />
 
             <Image src="/landing/elektroplan.jpg" alt="Elektroplan" width={180} height={80} className="object-contain h-12 w-auto grayscale" />
             <Image src="/landing/jd.svg" alt="JD" width={180} height={80} className="object-contain h-12 w-auto grayscale" />
@@ -287,8 +292,8 @@ export default async function Home({ params }) {
             <Image src="/landing/go4energy.png" alt="Go4Energy" width={180} height={80} className="object-contain h-12 w-auto grayscale" />
             <Image src="/landing/hyper_facade.webp" alt="Hyper Facade" width={180} height={80} className="object-contain h-6 w-auto grayscale" />
             <Image src="/landing/tensor.png" alt="Tensor" width={180} height={80} className="object-contain h-16 w-auto grayscale" />
-            <Image src="/landing/divaro.png" alt="Divaro" width={180} height={80} className="object-contain h-16 w-auto grayscale" />
-            <Image src="/landing/elektrobull.png" alt="Elektro bull" width={180} height={80} className="object-contain h-16 w-auto grayscale" />
+            <Image src="/landing/divaro.webp" alt="Divaro" width={180} height={80} className="object-contain h-16 w-auto grayscale" />
+            <Image src="/landing/elektrobull.webp" alt="Elektro bull" width={180} height={80} className="object-contain h-16 w-auto grayscale" />
 
           </div>
         </div>
