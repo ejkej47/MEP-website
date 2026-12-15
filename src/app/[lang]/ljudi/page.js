@@ -1,5 +1,10 @@
 import PersonCard from '../../../components/ljudi/PersonCard';
 import { getDictionary } from '../../../dictionaries/getDictionary';
+import { pageMetadata } from '../../../lib/seo';
+
+export function generateMetadata({ params }) {
+  return pageMetadata(params.lang, '/ljudi');
+}
 
 export default async function PeoplePage({ params }) {
   const dict = await getDictionary(params.lang);

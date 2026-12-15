@@ -1,6 +1,11 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import { getDictionary } from '../../../dictionaries/getDictionary';
+import { pageMetadata } from '../../../lib/seo';
+
+export function generateMetadata({ params }) {
+  return pageMetadata(params.lang, '/usluge');
+}
 
 export default async function ServicesPage({ params }) {
   const dict = await getDictionary(params.lang);

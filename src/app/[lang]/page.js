@@ -1,6 +1,11 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import { getDictionary } from '../../dictionaries/getDictionary';
+import { pageMetadata } from '../../lib/seo';
+
+export function generateMetadata({ params }) {
+  return pageMetadata(params.lang, '');
+}
 
 export default async function Home({ params }) {
   // Učitavanje odgovarajućeg rečnika na osnovu jezika
@@ -8,8 +13,23 @@ export default async function Home({ params }) {
   const { landing } = dict;
   const { lang } = params;
 
+  // FAQ strukturirani podaci (isti tekst kao FAQ sekcija na stranici)
+  const faqJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: [1, 2, 3].map((n) => ({
+      '@type': 'Question',
+      name: landing.faq[`q${n}`],
+      acceptedAnswer: { '@type': 'Answer', text: landing.faq[`a${n}`] }
+    }))
+  };
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+      />
       {/* HERO SEKCIJA */}
       <section className="relative pt-16 pb-24 md:pt-32 md:pb-32 overflow-hidden min-h-[80vh] flex items-center">
         
@@ -134,7 +154,7 @@ export default async function Home({ params }) {
             {/* Velika Slika Placeholder */}
             <div className="w-full aspect-video md:aspect-[21/9] bg-neutral-200 border border-neutral-300 relative flex items-center justify-center overflow-hidden transition-all duration-500">
               <Image 
-                src="/landing/landing-projekti-v4.webp" 
+                src="/landing/landing-projekti-v5.webp" 
                 alt={landing.statements.s3.title} 
                 fill
                 sizes="(max-width: 768px) 100vw, 1280px"
@@ -284,6 +304,7 @@ export default async function Home({ params }) {
             <Image src="/landing/tensor.png" alt="Tensor" width={180} height={80} className="object-contain h-16 w-auto grayscale" />
             <Image src="/landing/divaro.webp" alt="Divaro" width={180} height={80} className="object-contain h-16 w-auto grayscale" />
             <Image src="/landing/elektrobull.webp" alt="Elektro bull" width={180} height={80} className="object-contain h-16 w-auto grayscale" />
+            <Image src="/landing/noordentec.webp" alt="Noordentec" width={180} height={80} className="object-contain h-8 w-auto grayscale" />
 
             <Image src="/landing/elektroplan.jpg" alt="Elektroplan" width={180} height={80} className="object-contain h-12 w-auto grayscale" />
             <Image src="/landing/jd.svg" alt="JD" width={180} height={80} className="object-contain h-12 w-auto grayscale" />
@@ -294,6 +315,7 @@ export default async function Home({ params }) {
             <Image src="/landing/tensor.png" alt="Tensor" width={180} height={80} className="object-contain h-16 w-auto grayscale" />
             <Image src="/landing/divaro.webp" alt="Divaro" width={180} height={80} className="object-contain h-16 w-auto grayscale" />
             <Image src="/landing/elektrobull.webp" alt="Elektro bull" width={180} height={80} className="object-contain h-16 w-auto grayscale" />
+            <Image src="/landing/noordentec.webp" alt="Noordentec" width={180} height={80} className="object-contain h-8 w-auto grayscale" />
 
           </div>
         </div>

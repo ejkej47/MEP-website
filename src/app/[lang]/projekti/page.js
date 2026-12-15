@@ -3,6 +3,11 @@ import Image from 'next/image';
 import { getDictionary } from '../../../dictionaries/getDictionary';
 import ProjectCard from '../../../components/projects/ProjectCard';
 import { getProjectsData } from '../../../data/projects';
+import { pageMetadata } from '../../../lib/seo';
+
+export function generateMetadata({ params }) {
+  return pageMetadata(params.lang, '/projekti');
+}
 
 export default async function ProjectsPage({ params }) {
   const dict = await getDictionary(params.lang);

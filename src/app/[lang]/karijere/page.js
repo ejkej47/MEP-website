@@ -1,5 +1,10 @@
 import Link from 'next/link';
 import { getDictionary } from '../../../dictionaries/getDictionary';
+import { pageMetadata } from '../../../lib/seo';
+
+export function generateMetadata({ params }) {
+  return pageMetadata(params.lang, '/karijere');
+}
 
 export default async function CareersPage({ params }) {
   const dict = await getDictionary(params.lang);

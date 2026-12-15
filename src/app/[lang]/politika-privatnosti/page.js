@@ -1,4 +1,9 @@
 import { getDictionary } from '../../../dictionaries/getDictionary';
+import { pageMetadata } from '../../../lib/seo';
+
+export function generateMetadata({ params }) {
+  return pageMetadata(params.lang, '/politika-privatnosti');
+}
 
 export default async function PrivacyPolicy({ params: { lang } }) {
   const dict = await getDictionary(lang);

@@ -1,0 +1,34 @@
+# EE&C MEP
+
+> EE&C MEP is an independent MEP engineering consultancy from Pančevo, Serbia, founded in 2023 by Uroš Milenković. It provides electrical design (high and low voltage installations, indoor and outdoor lighting), BIM modeling in Autodesk Revit, clash detection and multidisciplinary MEP coordination for data centers, industrial, logistics, commercial and residential buildings in Germany, the United Kingdom and Serbia.
+
+Contact: office@eecmep.com · +381 64 1187381 · Oslobođenja 25V/11, 26000 Pančevo, Serbia
+Languages: English, Serbian, German
+
+## Pages
+
+- [Home](https://eecmep.com/en): overview of services and FAQ
+- [About Us](https://eecmep.com/en/o-nama): company history, vision and mission
+- [Services](https://eecmep.com/en/usluge): electrical design, BIM modeling and coordination
+- [Projects](https://eecmep.com/en/projekti): reference projects
+- [People](https://eecmep.com/en/ljudi): team
+- [Careers](https://eecmep.com/en/karijere): open positions
+- [Contact](https://eecmep.com/en/kontakt): address, phone, email and contact form
+
+## Selected projects
+
+- Yondr Data Center, Buildings A and B, London, United Kingdom (2023–2026)
+- ESMC semiconductor fab, Dresden, Germany (2026)
+- Amazon logistics centers DNW3 Düsseldorf and DNW5 Troisdorf, Germany (2026)
+- Siemens Campus Erlangen, New Building F80, Germany (2026)
+- Scandic Frankfurt Hafenpark Quartier Hotel, Frankfurt am Main, Germany (2023–2024)
+- Shopping Mall Düsseldorf, Germany (2022–2024)
+- Delta Danube multipurpose production hall, Kovin, Serbia (2026)
+
+## Serbian / Srpski
+
+- [Početna](https://eecmep.com/sr) · [Usluge](https://eecmep.com/sr/usluge) · [Projekti](https://eecmep.com/sr/projekti) · [Kontakt](https://eecmep.com/sr/kontakt)
+
+## German / Deutsch
+
+- [Startseite](https://eecmep.com/de) · [Leistungen](https://eecmep.com/de/usluge) · [Projekte](https://eecmep.com/de/projekti) · [Kontakt](https://eecmep.com/de/kontakt)

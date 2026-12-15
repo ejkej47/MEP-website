@@ -1,6 +1,26 @@
-// Redosled: velike zgrade, pa stambene zgrade i kuce, pa event centar, pa perionice i stanovi.
-
+// Redosled: najveći i najpoznatiji projekti (data centar, fabrike, logistika, Siemens) prvo,
+// pa ostali projekti u Nemačkoj, pa projekti u Srbiji (hala, poslovno-stambeni i stambeni objekti, event centar, kuće, perionice).
 const rawProjectsData = [
+  {
+    id: 76,
+    year: '2023-2026',
+    image: '/projects/Yondr Datacentar Building A and B.webp',
+    title: {
+      en: 'Yondr Data Center, Buildings A and B',
+      sr: 'Yondr data centar, zgrade A i B',
+      de: 'Yondr Rechenzentrum, Gebäude A und B'
+    },
+    location: {
+      en: 'London, United Kingdom',
+      sr: 'London, Velika Britanija',
+      de: 'London, Vereinigtes Königreich'
+    },
+    tasks: {
+      en: 'Electrical design for a data center campus (Buildings A and B), including power distribution, power supply for critical IT and cooling infrastructure, cable routing, indoor and outdoor lighting, and low-voltage systems.',
+      sr: 'Projektovanje elektroinstalacija za kampus data centra (zgrade A i B), uključujući razvod napajanja, napajanje kritične IT i rashladne infrastrukture, trase kablova, unutrašnje i spoljašnje osvetljenje, kao i sisteme slabe struje.',
+      de: 'Elektroplanung für einen Rechenzentrumscampus (Gebäude A und B), einschließlich Energieverteilung, Versorgung der kritischen IT- und Kühlinfrastruktur, Kabeltrassenplanung, Innen- und Außenbeleuchtung sowie Schwachstromanlagen.'
+    }
+  },
   {
     id: 1,
     year: '2026',
@@ -16,9 +36,69 @@ const rawProjectsData = [
       de: 'Dresden, Deutschland'
     },
     tasks: {
-      en: 'Design of high and low voltage installations, as well as indoor and outdoor lighting.',
-      sr: 'Projektovanje instalacija jake i slabe struje, kao i unutrašnjeg i spoljašnjeg osvetljenja.',
-      de: 'Planung von Stark- und Schwachstromanlagen sowie der Innen- und Außenbeleuchtung.'
+      en: 'Design of high and low voltage installations, as well as indoor and outdoor lighting, for the new semiconductor manufacturing site of the European Semiconductor Manufacturing Company (ESMC).',
+      sr: 'Projektovanje instalacija jake i slabe struje, kao i unutrašnjeg i spoljašnjeg osvetljenja, za novu fabriku poluprovodnika kompanije European Semiconductor Manufacturing Company (ESMC).',
+      de: 'Planung von Stark- und Schwachstromanlagen sowie der Innen- und Außenbeleuchtung für den neuen Halbleiter-Fertigungsstandort der European Semiconductor Manufacturing Company (ESMC).'
+    }
+  },
+  {
+    id: 77,
+    year: '2026',
+    image: '/projects/Amazon Düsseldorf DNW3.webp',
+    title: {
+      en: 'Amazon Logistics Center DNW3, Düsseldorf',
+      sr: 'Amazon logistički centar DNW3, Dizeldorf',
+      de: 'Amazon Logistikzentrum DNW3, Düsseldorf'
+    },
+    location: {
+      en: 'Düsseldorf, Germany',
+      sr: 'Dizeldorf, Nemačka',
+      de: 'Düsseldorf, Deutschland'
+    },
+    tasks: {
+      en: 'Electrical design for a large-scale logistics and distribution center, including power distribution, power supply for conveyor and sortation systems, warehouse and outdoor lighting, and low-voltage systems.',
+      sr: 'Projektovanje elektroinstalacija za veliki logističko-distributivni centar, uključujući razvod napajanja, napajanje transportnih i sortirnih sistema, osvetljenje skladišnog prostora i spoljašnje osvetljenje, kao i sisteme slabe struje.',
+      de: 'Elektroplanung für ein großes Logistik- und Verteilzentrum, einschließlich Energieverteilung, Stromversorgung der Förder- und Sortiertechnik, Hallen- und Außenbeleuchtung sowie Schwachstromanlagen.'
+    }
+  },
+  {
+    id: 78,
+    year: '2026',
+    image: '/projects/Amazon Troisdorf DNW5.webp',
+    title: {
+      en: 'Amazon Logistics Center DNW5, Troisdorf',
+      sr: 'Amazon logistički centar DNW5, Trojsdorf',
+      de: 'Amazon Logistikzentrum DNW5, Troisdorf'
+    },
+    location: {
+      en: 'Troisdorf, Germany',
+      sr: 'Trojsdorf, Nemačka',
+      de: 'Troisdorf, Deutschland'
+    },
+    tasks: {
+      en: 'Electrical design for a logistics center with automated sortation lines, including power distribution and sub-distribution boards, power supply for conveyor technology, warehouse hall lighting, and low-voltage systems.',
+      sr: 'Projektovanje elektroinstalacija za logistički centar sa automatizovanim sortirnim linijama, uključujući glavne i sporedne razvodne ormane, napajanje transportne tehnike, osvetljenje skladišne hale, kao i sisteme slabe struje.',
+      de: 'Elektroplanung für ein Logistikzentrum mit automatisierten Sortieranlagen, einschließlich Haupt- und Unterverteilungen, Stromversorgung der Fördertechnik, Hallenbeleuchtung sowie Schwachstromanlagen.'
+    }
+  },
+  {
+    id: 79,
+    year: '2026',
+    image: '/projects/Siemens Campus Erlangen, Neubau F80.webp',
+    title: {
+      en: 'Siemens Campus Erlangen, New Building F80',
+      sr: 'Siemens kampus Erlangen, nova zgrada F80',
+      de: 'Siemens Campus Erlangen, Neubau F80'
+    },
+    location: {
+      en: 'Erlangen, Germany',
+      sr: 'Erlangen, Nemačka',
+      de: 'Erlangen, Deutschland'
+    },
+    tasks: {
+      en: 'Design of high and low voltage installations for a new office building on the Siemens Campus, including power distribution, indoor and outdoor lighting, and IT and security systems.',
+      sr: 'Projektovanje instalacija jake i slabe struje za novu poslovnu zgradu u okviru Siemens kampusa, uključujući razvod napajanja, unutrašnje i spoljašnje osvetljenje, kao i IT i sigurnosne sisteme.',
+      de: 'Planung von Stark- und Schwachstromanlagen für ein neues Bürogebäude auf dem Siemens Campus, einschließlich Energieverteilung, Innen- und Außenbeleuchtung sowie IT- und Sicherheitstechnik.'
     }
   },
   {
@@ -42,26 +122,6 @@ const rawProjectsData = [
     }
   },
   {
-    id: 3,
-    year: '2023-2025',
-    image: '/projects/Višenamenska zgrada Degerfeld.webp',
-    title: {
-      en: 'Multipurpose Building Degerfeld',
-      sr: 'Višenamenska zgrada Degerfeld',
-      de: 'Mehrzweckgebäude Degerfeld'
-    },
-    location: {
-      en: 'Degerfeld, Germany',
-      sr: 'Degerfeld, Nemačka',
-      de: 'Degerfeld, Deutschland'
-    },
-    tasks: {
-      en: 'Design of high and low voltage installations, as well as indoor and outdoor lighting.',
-      sr: 'Projektovanje instalacija jake i slabe struje, kao i unutrašnjeg i spoljašnjeg osvetljenja.',
-      de: 'Planung von Stark- und Schwachstromanlagen sowie der Innen- und Außenbeleuchtung.'
-    }
-  },
-  {
     id: 4,
     year: '2022-2024',
     image: '/projects/Tržni centar Dizeldorf.webp',
@@ -76,9 +136,29 @@ const rawProjectsData = [
       de: 'Düsseldorf, Deutschland'
     },
     tasks: {
-      en: 'Design of high and low voltage installations, as well as indoor and outdoor lighting.',
-      sr: 'Projektovanje instalacija jake i slabe struje, kao i unutrašnjeg i spoljašnjeg osvetljenja.',
-      de: 'Planung von Stark- und Schwachstromanlagen sowie der Innen- und Außenbeleuchtung.'
+      en: 'Design of high and low voltage installations for a multi-storey retail and commercial building, including power supply for shops, indoor and façade lighting, and outdoor lighting.',
+      sr: 'Projektovanje instalacija jake i slabe struje za višespratni trgovinsko-poslovni objekat, uključujući napajanje prodajnih prostora, unutrašnje i fasadno osvetljenje, kao i spoljašnje osvetljenje.',
+      de: 'Planung von Stark- und Schwachstromanlagen für ein mehrgeschossiges Einzelhandels- und Geschäftsgebäude, einschließlich Stromversorgung der Ladenflächen, Innen- und Fassadenbeleuchtung sowie Außenbeleuchtung.'
+    }
+  },
+  {
+    id: 3,
+    year: '2023-2025',
+    image: '/projects/Višenamenska zgrada Degerfeld.webp',
+    title: {
+      en: 'Multipurpose Building Degerfeld',
+      sr: 'Višenamenska zgrada Degerfeld',
+      de: 'Mehrzweckgebäude Degerfeld'
+    },
+    location: {
+      en: 'Degerfeld, Germany',
+      sr: 'Degerfeld, Nemačka',
+      de: 'Degerfeld, Deutschland'
+    },
+    tasks: {
+      en: 'Design of high and low voltage installations for a multipurpose building with a glazed atrium, including power distribution, indoor and outdoor lighting, and low-voltage systems.',
+      sr: 'Projektovanje instalacija jake i slabe struje za višenamensku zgradu sa staklenim atrijumom, uključujući razvod napajanja, unutrašnje i spoljašnje osvetljenje, kao i sisteme slabe struje.',
+      de: 'Planung von Stark- und Schwachstromanlagen für ein Mehrzweckgebäude mit verglastem Atrium, einschließlich Energieverteilung, Innen- und Außenbeleuchtung sowie Schwachstromanlagen.'
     }
   },
   {
@@ -102,6 +182,46 @@ const rawProjectsData = [
     }
   },
   {
+    id: 80,
+    year: '2026',
+    image: '/projects/Delta Danube.webp',
+    title: {
+      en: 'Delta Danube Multipurpose Production Hall, Kovin',
+      sr: 'Višenamenska proizvodna hala Delta Danube, Kovin',
+      de: 'Mehrzweck-Produktionshalle Delta Danube, Kovin'
+    },
+    location: {
+      en: 'Kovin, Serbia',
+      sr: 'Kovin, Srbija',
+      de: 'Kovin, Serbien'
+    },
+    tasks: {
+      en: 'Design of high and low voltage installations for a multipurpose production hall with an office section, including power supply for production equipment, industrial hall lighting, outdoor lighting, and low-voltage systems.',
+      sr: 'Projektovanje instalacija jake i slabe struje za višenamensku proizvodnu halu sa kancelarijskim delom, uključujući napajanje proizvodne opreme, industrijsko osvetljenje hale, spoljašnje osvetljenje i sisteme slabe struje.',
+      de: 'Planung von Stark- und Schwachstromanlagen für eine Mehrzweck-Produktionshalle mit Bürotrakt, einschließlich Stromversorgung der Produktionsanlagen, Industriehallenbeleuchtung, Außenbeleuchtung und Schwachstromanlagen.'
+    }
+  },
+  {
+    id: 81,
+    year: '2026',
+    image: '/projects/Zen Bašta Vršac.webp',
+    title: {
+      en: 'Zen Bašta, Vršac',
+      sr: 'Zen Bašta, Vršac',
+      de: 'Zen Bašta, Vršac'
+    },
+    location: {
+      en: 'Vršac, Serbia',
+      sr: 'Vršac, Srbija',
+      de: 'Vršac, Serbien'
+    },
+    tasks: {
+      en: 'Design of high and low voltage installations for a multi-storey commercial and residential building with ground-floor hospitality spaces, including main and sub-distribution boards, indoor, façade and outdoor lighting, and low-voltage systems.',
+      sr: 'Projektovanje instalacija jake i slabe struje za višespratni poslovno-stambeni objekat sa ugostiteljskim prostorima u prizemlju, uključujući glavne i sporedne razvodne ormane, unutrašnje, fasadno i spoljašnje osvetljenje, kao i sisteme slabe struje.',
+      de: 'Planung von Stark- und Schwachstromanlagen für ein mehrgeschossiges Geschäfts- und Wohngebäude mit Gastronomieflächen im Erdgeschoss, einschließlich Haupt- und Unterverteilungen, Innen-, Fassaden- und Außenbeleuchtung sowie Schwachstromanlagen.'
+    }
+  },
+  {
     id: 6,
     year: '2025-2026',
     image: '/projects/Stambeni objekat ulica Oslobodjenja.webp',
@@ -116,9 +236,49 @@ const rawProjectsData = [
       de: 'Pančevo, Serbien'
     },
     tasks: {
-      en: 'Design of high and low voltage installations, as well as indoor and outdoor lighting.',
-      sr: 'Projektovanje instalacija jake i slabe struje, kao i unutrašnjeg i spoljašnjeg osvetljenja.',
-      de: 'Planung von Stark- und Schwachstromanlagen sowie der Innen- und Außenbeleuchtung.'
+      en: 'Design of high and low voltage installations for a multi-storey residential building with a commercial ground floor, including apartment distribution boards, indoor and outdoor lighting, intercom, and telecommunication installations.',
+      sr: 'Projektovanje instalacija jake i slabe struje za višespratni stambeni objekat sa poslovnim prizemljem, uključujući stanske razvodne table, unutrašnje i spoljašnje osvetljenje, interfonsku i telekomunikacionu instalaciju.',
+      de: 'Planung von Stark- und Schwachstromanlagen für ein mehrgeschossiges Wohngebäude mit Gewerbe im Erdgeschoss, einschließlich Wohnungsverteiler, Innen- und Außenbeleuchtung, Gegensprechanlage und Telekommunikationsinstallationen.'
+    }
+  },
+  {
+    id: 12,
+    year: '2023',
+    image: '/projects/GLAMOUR.webp',
+    title: {
+      en: 'Glamour Event Center, Kovačica',
+      sr: 'Event centar Glamour, Kovačica',
+      de: 'Veranstaltungszentrum Glamour, Kovačica'
+    },
+    location: {
+      en: 'Kovačica, Serbia',
+      sr: 'Kovačica, Srbija',
+      de: 'Kovačica, Serbien'
+    },
+    tasks: {
+      en: 'Execution Design for electrical installations of a multi-level event facility (up to 450 guests), including the design of main distribution boards, power supply for high-capacity catering and climate control systems, decorative and functional indoor lighting control, and external lighting for the event complex and parking area.',
+      sr: 'Izvođački projekat elektroinstalacija za višenamenski event centar (do 450 gostiju), uključujući projektovanje glavnih razvodnih ormana, napajanje opreme za ugostiteljstvo visokog kapaciteta i sistema za klimatizaciju, kontrolu dekorativnog i funkcionalnog unutrašnjeg osvetljenja, kao i spoljašnje osvetljenje kompleksa i parkinga.',
+      de: 'Ausführungsplanung der Elektroinstallationen für ein mehrstöckiges Veranstaltungszentrum (bis zu 450 Gäste), einschließlich der Planung von Hauptverteilern, Stromversorgung für Hochleistungsgastronomie und Klimaanlagen, Steuerung der dekorativen und funktionalen Innenbeleuchtung sowie Außenbeleuchtung für den Veranstaltungskomplex und Parkplatz.'
+    }
+  },
+  {
+    id: 11,
+    year: '2025',
+    image: '/projects/Kovac.webp',
+    title: {
+      en: 'Kovač Residence, Zrenjanin',
+      sr: 'Rezidencija Kovač, Zrenjanin',
+      de: 'Residenz Kovač, Zrenjanin'
+    },
+    location: {
+      en: 'Zrenjanin, Serbia',
+      sr: 'Zrenjanin, Srbija',
+      de: 'Zrenjanin, Serbien'
+    },
+    tasks: {
+      en: 'Execution Design for electrical engineering and building services of a modern villa-style accommodation and hospitality facility, including main and sub-distribution boards, functional indoor architectural lighting, premium outdoor and landscape illumination, as well as integrated extra-low voltage (ELV) networks for guest Wi-Fi and access control.',
+      sr: 'Izvođački projekat elektroinstalacija za moderan ugostiteljski objekat u stilu vile, uključujući glavne i sporedne razvodne ormane, funkcionalno unutrašnje arhitektonsko osvetljenje, premium spoljašnje i pejzažno osvetljenje, kao i integrisane mreže slabe struje za Wi-Fi i kontrolu pristupa.',
+      de: 'Ausführungsplanung der Elektrotechnik für eine moderne Beherbergungs- und Gastronomieeinrichtung im Villenstil, einschließlich Haupt- und Unterverteilungen, funktionaler Architektur-Innenbeleuchtung, hochwertiger Außen- und Landschaftsbeleuchtung sowie integrierter Schwachstromnetze für Gäste-WLAN und Zutrittskontrolle.'
     }
   },
   {
@@ -202,49 +362,9 @@ const rawProjectsData = [
     }
   },
   {
-    id: 11,
-    year: '2025',
-    image: '/projects/image40.jpeg',
-    title: {
-      en: 'Kovač Residence, Zrenjanin',
-      sr: 'Rezidencija Kovač, Zrenjanin',
-      de: 'Residenz Kovač, Zrenjanin'
-    },
-    location: {
-      en: 'Zrenjanin, Serbia',
-      sr: 'Zrenjanin, Srbija',
-      de: 'Zrenjanin, Serbien'
-    },
-    tasks: {
-      en: 'Execution Design for electrical engineering and building services of a modern villa-style accommodation and hospitality facility, including main and sub-distribution boards, functional indoor architectural lighting, premium outdoor and landscape illumination, as well as integrated extra-low voltage (ELV) networks for guest Wi-Fi and access control.',
-      sr: 'Izvođački projekat elektroinstalacija za moderan ugostiteljski objekat u stilu vile, uključujući glavne i sporedne razvodne ormane, funkcionalno unutrašnje arhitektonsko osvetljenje, premium spoljašnje i pejzažno osvetljenje, kao i integrisane mreže slabe struje za Wi-Fi i kontrolu pristupa.',
-      de: 'Ausführungsplanung der Elektrotechnik für eine moderne Beherbergungs- und Gastronomieeinrichtung im Villenstil, einschließlich Haupt- und Unterverteilungen, funktionaler Architektur-Innenbeleuchtung, hochwertiger Außen- und Landschaftsbeleuchtung sowie integrierter Schwachstromnetze für Gäste-WLAN und Zutrittskontrolle.'
-    }
-  },
-  {
-    id: 12,
-    year: '2023',
-    image: '/projects/image38.jpeg',
-    title: {
-      en: 'Glamour Event Center, Kovačica',
-      sr: 'Event centar Glamour, Kovačica',
-      de: 'Veranstaltungszentrum Glamour, Kovačica'
-    },
-    location: {
-      en: 'Kovačica, Serbia',
-      sr: 'Kovačica, Srbija',
-      de: 'Kovačica, Serbien'
-    },
-    tasks: {
-      en: 'Execution Design for electrical installations of a multi-level event facility (up to 450 guests), including the design of main distribution boards, power supply for high-capacity catering and climate control systems, decorative and functional indoor lighting control, and external lighting for the event complex and parking area.',
-      sr: 'Izvođački projekat elektroinstalacija za višenamenski event centar (do 450 gostiju), uključujući projektovanje glavnih razvodnih ormana, napajanje opreme za ugostiteljstvo visokog kapaciteta i sistema za klimatizaciju, kontrolu dekorativnog i funkcionalnog unutrašnjeg osvetljenja, kao i spoljašnje osvetljenje kompleksa i parkinga.',
-      de: 'Ausführungsplanung der Elektroinstallationen für ein mehrstöckiges Veranstaltungszentrum (bis zu 450 Gäste), einschließlich der Planung von Hauptverteilern, Stromversorgung für Hochleistungsgastronomie und Klimaanlagen, Steuerung der dekorativen und funktionalen Innenbeleuchtung sowie Außenbeleuchtung für den Veranstaltungskomplex und Parkplatz.'
-    }
-  },
-  {
     id: 13,
     year: '2025',
-    image: '/projects/image34.webp',
+    image: '/projects/PERIONICA VRSAC.webp',
     title: {
       en: 'Self-Service Royal Car Wash, Vršac',
       sr: 'Samouslužna autoperionica Royal, Vršac',
@@ -264,7 +384,7 @@ const rawProjectsData = [
   {
     id: 14,
     year: '2025',
-    image: '/projects/image35.jpeg',
+    image: '/projects/PERIONICA PLANDISTE.webp',
     title: {
       en: 'Tip-Top Car Wash, Plandište',
       sr: 'Autoperionica Tip-Top, Plandište',
@@ -284,7 +404,7 @@ const rawProjectsData = [
   {
     id: 15,
     year: '2025',
-    image: '/projects/image39.jpeg',
+    image: '/projects/PERIONICA STELA.webp',
     title: {
       en: 'Stela Car Wash, Kovačica',
       sr: 'Autoperionica Stela, Kovačica',
@@ -300,7 +420,12 @@ const rawProjectsData = [
       sr: 'Izvođački projekat elektroenergetskih instalacija samouslužne autoperionice, uključujući napajanje specijalizovane opreme za pranje, trase kablova i glavne razvodne ormane.',
       de: 'Ausführungsplanung der Starkstromanlagen für eine SB-Waschanlage, einschließlich Stromversorgung für spezielle Waschanlagen, Kabeltrassenplanung und Hauptverteilungen.'
     }
-  },
+  }
+
+  // ===== SKLONJENI PROJEKTI (pod komentarom) =====
+  // Da vratiš projekat: izvadi ga iz komentara ispod i ubaci gore na željeno mesto,
+  // i vrati njegovu sliku iz arhiva/projekti/ u public/projects/.
+  /*
   {
     id: 16,
     year: '2024',
@@ -320,12 +445,7 @@ const rawProjectsData = [
       sr: 'Izvođački projekat elektroinstalacija za stambeni prostor, uključujući raspored premium unutrašnjeg osvetljenja, prilagođeno pozicioniranje priključnica, pripremu za pametnu kuću (smart home) i dizajn niskonaponskih razvodnih tabli prilagođenih modernom stanovanju.',
       de: 'Ausführungsplanung für Wohngebäudeelektrik, einschließlich Premium-Innenbeleuchtungskonzepten, maßgeschneiderter Steckdosenplatzierung, Smart-Home-Vorbereitung und Planung von Niederspannungsverteilern für modernes Wohnen.'
     }
-  }
-
-  // ===== SKLONJENI PROJEKTI (pod komentarom) =====
-  // Da vratiš projekat: izvadi ga iz komentara ispod i ubaci gore na željeno mesto,
-  // i vrati njegovu sliku iz arhiva/projekti/ u public/projects/.
-  /*
+  },
   {
     id: 74,
     year: '2023–2025',

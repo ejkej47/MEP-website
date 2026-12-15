@@ -1,5 +1,10 @@
 import { getDictionary } from '../../../dictionaries/getDictionary';
 import ContactForm from '../../../components/contact/ContactForm';
+import { pageMetadata } from '../../../lib/seo';
+
+export function generateMetadata({ params }) {
+  return pageMetadata(params.lang, '/kontakt');
+}
 
 export default async function ContactPage({ params }) {
   const dict = (await getDictionary(params.lang)).contact;
