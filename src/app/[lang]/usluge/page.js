@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import { getDictionary } from '../../../dictionaries/getDictionary';
-import { pageMetadata } from '../../../lib/seo';
+import { pageMetadata, BASE_URL } from '../../../lib/seo';
 
 export function generateMetadata({ params }) {
   return pageMetadata(params.lang, '/usluge');
@@ -12,8 +12,30 @@ export default async function ServicesPage({ params }) {
   const { services } = dict;
   const { lang } = params;
 
+  // Strukturirani podaci: usluge firme (za Google i AI pretrage)
+  const servicesJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: services.title,
+    itemListElement: ['s1', 's2', 's3', 's4', 's5', 's6', 's7'].map((key, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      item: {
+        '@type': 'Service',
+        name: services[key].title,
+        description: services[key].desc,
+        provider: { '@id': `${BASE_URL}/#organization` },
+        areaServed: ['Serbia', 'Germany', 'United Kingdom']
+      }
+    }))
+  };
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(servicesJsonLd) }}
+      />
       {/* HEADER SEKCIJA */}
       <section className="pt-8 md:pt-12">
         <div className="max-w-7xl mx-auto px-6">

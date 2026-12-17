@@ -12,12 +12,12 @@ const PAGES = {
   '': {
     title: {
       en: 'EE&C MEP | Electrical Design & BIM Modeling',
-      sr: 'EE&C MEP | Elektro projektovanje i BIM modelovanje',
+      sr: 'EE&C MEP | MEP i elektro projektovanje, BIM – Srbija',
       de: 'EE&C MEP | Elektroplanung & BIM-Modellierung'
     },
     description: {
       en: 'MEP engineering firm from Pančevo, Serbia. Electrical design, BIM modeling and coordination for data centers, industrial, commercial and residential projects across Europe.',
-      sr: 'Inženjerska firma iz Pančeva za MEP projektovanje. Elektro projektovanje, BIM modelovanje i koordinacija za data centre, industrijske, poslovne i stambene objekte u Evropi.',
+      sr: 'MEP projektantska firma iz Pančeva, Srbija. Elektro projektovanje, BIM modelovanje i koordinacija za data centre, industrijske, poslovne i stambene objekte u Srbiji i Evropi.',
       de: 'MEP-Ingenieurbüro aus Pančevo, Serbien. Elektroplanung, BIM-Modellierung und Koordination für Rechenzentren, Industrie-, Gewerbe- und Wohnprojekte in ganz Europa.'
     }
   },

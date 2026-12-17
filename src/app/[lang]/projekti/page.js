@@ -3,7 +3,7 @@ import Image from 'next/image';
 import { getDictionary } from '../../../dictionaries/getDictionary';
 import ProjectCard from '../../../components/projects/ProjectCard';
 import { getProjectsData } from '../../../data/projects';
-import { pageMetadata } from '../../../lib/seo';
+import { pageMetadata, BASE_URL } from '../../../lib/seo';
 
 export function generateMetadata({ params }) {
   return pageMetadata(params.lang, '/projekti');
@@ -15,8 +15,32 @@ export default async function ProjectsPage({ params }) {
 
   const projectsData = getProjectsData(params.lang);
 
+  // Strukturirani podaci: spisak projekata (za Google i AI pretrage)
+  const projectsJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: projects.title,
+    itemListElement: projectsData.map((project, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      item: {
+        '@type': 'CreativeWork',
+        name: project.title,
+        description: project.tasks,
+        temporalCoverage: project.year.replace('-', '/'),
+        locationCreated: { '@type': 'Place', name: project.location },
+        image: BASE_URL + encodeURI(project.image),
+        creator: { '@id': `${BASE_URL}/#organization` }
+      }
+    }))
+  };
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(projectsJsonLd) }}
+      />
       {/* HEADER SEKCIJA */}
       <section className="pt-8 md:pt-12">
         <div className="max-w-7xl mx-auto px-6">

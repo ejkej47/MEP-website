@@ -1,4 +1,25 @@
 User-agent: *
+# Logotipi partnera nisu slike nase firme: ne prikazivati ih kao slicicu sajta u pretrazi
+Disallow: /landing/archiplan.png
+Disallow: /_next/image?url=%2Flanding%2Farchiplan.png
+Disallow: /landing/divaro.webp
+Disallow: /_next/image?url=%2Flanding%2Fdivaro.webp
+Disallow: /landing/elektrobull.webp
+Disallow: /_next/image?url=%2Flanding%2Felektrobull.webp
+Disallow: /landing/elektroplan.jpg
+Disallow: /_next/image?url=%2Flanding%2Felektroplan.jpg
+Disallow: /landing/go4energy.png
+Disallow: /_next/image?url=%2Flanding%2Fgo4energy.png
+Disallow: /landing/hyper_facade.webp
+Disallow: /_next/image?url=%2Flanding%2Fhyper_facade.webp
+Disallow: /landing/jd.svg
+Disallow: /_next/image?url=%2Flanding%2Fjd.svg
+Disallow: /landing/mega_modulor.jpg
+Disallow: /_next/image?url=%2Flanding%2Fmega_modulor.jpg
+Disallow: /landing/noordentec.webp
+Disallow: /_next/image?url=%2Flanding%2Fnoordentec.webp
+Disallow: /landing/tensor.png
+Disallow: /_next/image?url=%2Flanding%2Ftensor.png
 Allow: /
 
 Sitemap: https://eecmep.com/sitemap.xml

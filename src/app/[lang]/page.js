@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import { getDictionary } from '../../dictionaries/getDictionary';
-import { pageMetadata } from '../../lib/seo';
+import { pageMetadata, BASE_URL } from '../../lib/seo';
 
 export function generateMetadata({ params }) {
   return pageMetadata(params.lang, '');
@@ -13,11 +13,20 @@ export default async function Home({ params }) {
   const { landing } = dict;
   const { lang } = params;
 
+  // Sva pitanja iz rečnika (q1, q2, ...), redom
+  const faqNumbers = Object.keys(landing.faq)
+    .filter((k) => /^q\d+$/.test(k))
+    .map((k) => Number(k.slice(1)))
+    .sort((a, b) => a - b);
+
   // FAQ strukturirani podaci (isti tekst kao FAQ sekcija na stranici)
   const faqJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
-    mainEntity: [1, 2, 3].map((n) => ({
+    url: `${BASE_URL}/${lang}`,
+    primaryImageOfPage: { '@type': 'ImageObject', url: `${BASE_URL}/og-image.png`, width: 1200, height: 630 },
+    about: { '@id': `${BASE_URL}/#organization` },
+    mainEntity: faqNumbers.map((n) => ({
       '@type': 'Question',
       name: landing.faq[`q${n}`],
       acceptedAnswer: { '@type': 'Answer', text: landing.faq[`a${n}`] }
@@ -231,47 +240,20 @@ export default async function Home({ params }) {
           </div>
 
           <div className="border-t-2 border-black">
-            {/* Pitanje 1 */}
-            <details className="group [&_summary::-webkit-details-marker]:hidden border-b border-neutral-200 hover:bg-neutral-50 transition-colors cursor-pointer">
-              <summary className="flex items-center justify-between p-6">
-                <h3 className="text-lg md:text-xl font-bold tracking-tight pr-4">{landing.faq.q1}</h3>
-                <span className="relative flex-shrink-0 ml-1.5 w-5 h-5">
-                  <svg className="absolute inset-0 w-5 h-5 opacity-100 group-open:opacity-0 transition-opacity duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2"><path strokeLinecap="square" strokeLinejoin="miter" d="M12 4v16m8-8H4"/></svg>
-                  <svg className="absolute inset-0 w-5 h-5 opacity-0 group-open:opacity-100 transition-opacity duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2"><path strokeLinecap="square" strokeLinejoin="miter" d="M20 12H4"/></svg>
-                </span>
-              </summary>
-              <div className="px-6 pb-6 text-neutral-600 text-sm md:text-base leading-relaxed whitespace-pre-line">
-                {landing.faq.a1}
-              </div>
-            </details>
-
-            {/* Pitanje 2 */}
-            <details className="group [&_summary::-webkit-details-marker]:hidden border-b border-neutral-200 hover:bg-neutral-50 transition-colors cursor-pointer">
-              <summary className="flex items-center justify-between p-6">
-                <h3 className="text-lg md:text-xl font-bold tracking-tight pr-4">{landing.faq.q2}</h3>
-                <span className="relative flex-shrink-0 ml-1.5 w-5 h-5">
-                  <svg className="absolute inset-0 w-5 h-5 opacity-100 group-open:opacity-0 transition-opacity duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2"><path strokeLinecap="square" strokeLinejoin="miter" d="M12 4v16m8-8H4"/></svg>
-                  <svg className="absolute inset-0 w-5 h-5 opacity-0 group-open:opacity-100 transition-opacity duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2"><path strokeLinecap="square" strokeLinejoin="miter" d="M20 12H4"/></svg>
-                </span>
-              </summary>
-              <div className="px-6 pb-6 text-neutral-600 text-sm md:text-base leading-relaxed whitespace-pre-line">
-                {landing.faq.a2}
-              </div>
-            </details>
-
-            {/* Pitanje 3 */}
-            <details className="group [&_summary::-webkit-details-marker]:hidden border-b border-neutral-200 hover:bg-neutral-50 transition-colors cursor-pointer">
-              <summary className="flex items-center justify-between p-6">
-                <h3 className="text-lg md:text-xl font-bold tracking-tight pr-4">{landing.faq.q3}</h3>
-                <span className="relative flex-shrink-0 ml-1.5 w-5 h-5">
-                  <svg className="absolute inset-0 w-5 h-5 opacity-100 group-open:opacity-0 transition-opacity duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2"><path strokeLinecap="square" strokeLinejoin="miter" d="M12 4v16m8-8H4"/></svg>
-                  <svg className="absolute inset-0 w-5 h-5 opacity-0 group-open:opacity-100 transition-opacity duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2"><path strokeLinecap="square" strokeLinejoin="miter" d="M20 12H4"/></svg>
-                </span>
-              </summary>
-              <div className="px-6 pb-6 text-neutral-600 text-sm md:text-base leading-relaxed whitespace-pre-line">
-                {landing.faq.a3}
-              </div>
-            </details>
+            {faqNumbers.map((n) => (
+              <details key={n} className="group [&_summary::-webkit-details-marker]:hidden border-b border-neutral-200 hover:bg-neutral-50 transition-colors cursor-pointer">
+                <summary className="flex items-center justify-between p-6">
+                  <h3 className="text-lg md:text-xl font-bold tracking-tight pr-4">{landing.faq[`q${n}`]}</h3>
+                  <span className="relative flex-shrink-0 ml-1.5 w-5 h-5">
+                    <svg className="absolute inset-0 w-5 h-5 opacity-100 group-open:opacity-0 transition-opacity duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2"><path strokeLinecap="square" strokeLinejoin="miter" d="M12 4v16m8-8H4"/></svg>
+                    <svg className="absolute inset-0 w-5 h-5 opacity-0 group-open:opacity-100 transition-opacity duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2"><path strokeLinecap="square" strokeLinejoin="miter" d="M20 12H4"/></svg>
+                  </span>
+                </summary>
+                <div className="px-6 pb-6 text-neutral-600 text-sm md:text-base leading-relaxed whitespace-pre-line">
+                  {landing.faq[`a${n}`]}
+                </div>
+              </details>
+            ))}
           </div>
         </div>
       </section>
