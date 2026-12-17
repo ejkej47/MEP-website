@@ -202,6 +202,46 @@ const rawProjectsData = [
     }
   },
   {
+    id: 82,
+    year: '2026',
+    image: '/projects/Stambeno poslovni kompleks - Kutko.webp',
+    title: {
+      en: 'Kutko Residential and Commercial Complex',
+      sr: 'Stambeno-poslovni kompleks Kutko',
+      de: 'Wohn- und Geschäftskomplex Kutko'
+    },
+    location: {
+      en: 'Pančevo, Serbia',
+      sr: 'Pančevo, Srbija',
+      de: 'Pančevo, Serbien'
+    },
+    tasks: {
+      en: 'Design of high and low voltage installations for a residential and commercial complex of several multi-storey buildings with commercial ground floors, including main and sub-distribution boards, apartment distribution boards, rooftop photovoltaic systems, indoor and outdoor lighting, and low-voltage systems.',
+      sr: 'Projektovanje instalacija jake i slabe struje za stambeno-poslovni kompleks od više višespratnih objekata sa poslovnim prizemljima, uključujući glavne i sporedne razvodne ormane, stanske razvodne table, krovne fotonaponske sisteme, unutrašnje i spoljašnje osvetljenje, kao i sisteme slabe struje.',
+      de: 'Planung von Stark- und Schwachstromanlagen für einen Wohn- und Geschäftskomplex aus mehreren mehrgeschossigen Gebäuden mit Gewerbeflächen im Erdgeschoss, einschließlich Haupt- und Unterverteilungen, Wohnungsverteiler, Photovoltaikanlagen auf den Dächern, Innen- und Außenbeleuchtung sowie Schwachstromanlagen.'
+    }
+  },
+  {
+    id: 83,
+    year: '2026',
+    image: '/projects/Hotel - Kutko.webp',
+    title: {
+      en: 'Hotel Kutko',
+      sr: 'Hotel Kutko',
+      de: 'Hotel Kutko'
+    },
+    location: {
+      en: 'Pančevo, Serbia',
+      sr: 'Pančevo, Srbija',
+      de: 'Pančevo, Serbien'
+    },
+    tasks: {
+      en: 'Design of high and low voltage installations for a multi-storey hotel with ground-floor hospitality and commercial spaces, including main and sub-distribution boards, power supply for rooms and technical systems, indoor, façade and outdoor lighting, and low-voltage systems.',
+      sr: 'Projektovanje instalacija jake i slabe struje za višespratni hotel sa ugostiteljskim i poslovnim prostorima u prizemlju, uključujući glavne i sporedne razvodne ormane, napajanje soba i tehničkih sistema, unutrašnje, fasadno i spoljašnje osvetljenje, kao i sisteme slabe struje.',
+      de: 'Planung von Stark- und Schwachstromanlagen für ein mehrgeschossiges Hotel mit Gastronomie- und Gewerbeflächen im Erdgeschoss, einschließlich Haupt- und Unterverteilungen, Stromversorgung der Zimmer und technischen Anlagen, Innen-, Fassaden- und Außenbeleuchtung sowie Schwachstromanlagen.'
+    }
+  },
+  {
     id: 81,
     year: '2026',
     image: '/projects/Zen Bašta Vršac.webp',
